@@ -28,8 +28,8 @@ Toute intervention se conclut par l'un des trois états documentés suivants :
 
 L'échantillon documentaire ci-dessous expose la démarche d'investigation socio-technique appliquée aux systèmes complexes et aux transitions logicielles. Cette documentation permet d'évaluer la rigueur d'analyse sans livrer de protocoles d'exploitation automatisables.
 
-- Extrait libre du carnet de méthode via [Consultation du premier chapitre](https://denenodjimbondjim.lovable.app/boutique)
-- Soumission d'une question ou d'une situation anonymisée via le [Sas d'accueil direct](https://denenodjimbondjim.lovable.app/apporter-une-situation)
+- Extrait libre du carnet de méthode via [Consultation du premier chapitre](https://denenodjimbondjim.com/boutique)
+- Soumission d'une question ou d'une situation anonymisée via le [Sas d'accueil direct](https://denenodjimbondjim.com/apporter-une-situation)
 
 ---
 
@@ -43,4 +43,4 @@ Pour garantir l'efficacité de l'intervention et préserver la qualité des arbi
 5. Interventions forfaitaires délimitées dans le temps, excluant toute assistance en régie indéterminée.
 
 Accès au formulaire d'accueil et dépôt d'une situation :
-- [Apporter une situation](https://denenodjimbondjim.lovable.app/apporter-une-situation)
+- [Apporter une situation](https://denenodjimbondjim.com/apporter-une-situation)
