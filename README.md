@@ -1,46 +1,38 @@
-# Dénénodji Mbondjim
+# Dénénodji M’Bondjim
 
-> Independent AI Workflow Designer
-> Decision boundaries, state transitions & failure interception.
+**Independent Systems Designer & Researcher**
 
-J'interviens sur la gouvernance des flux d'intelligence artificielle et l'interception des défaillances invisibles de l'automatisation. Ma démarche décèle les déplacements silencieux de responsabilité humaine induits par les outils autonomes, pose des bornes d'arrêt explicites et examine les validations susceptibles de produire de fausses certitudes.
+I design systems that can evolve over time while preserving their memory and the autonomy of the people who use them.
 
----
+My work explores how human, organisational and technical environments change, how knowledge circulates, and under which conditions an intervention becomes necessary or can be withdrawn.
 
-## Domaines d'Intervention et Démarche de Preuve
+## The Archipelago
 
-| Défaillance observée | Mécanisme d'interception | Formalisation proposée |
-| --- | --- | --- |
-| Transfert silencieux de responsabilité vers un opérateur | Cartographie des arbitrages et bornes de charge cognitive | Grille d'exposition décisionnelle et matrice d'imputabilité |
-| Agent persistant dans une impasse logique | Bornes de récursion et conditions d'arrêt explicites | Spécification de transition d'états et protocole d'arrêt |
-| Perte de traçabilité entre outils hétérogènes | Identifiants immuables et passage de témoin strict | Schéma de provenance et règles de passage de témoin |
-| Validation aveugle de sorties plausibles | Tests contradictoires et révision humaine ciblée | Matrice de détection des faux positifs |
-| Refactorisation destructive non sollicitée | Verrous de commits et périmètres d'édition étanches | Diff minimal et journal d'impact à quatre échelles |
+The Archipelago is an ongoing experiment in the design of independent but connected territories. Each territory has its own purpose and conditions of operation.
 
-Toute intervention se conclut par l'un des trois états documentés suivants :
-1. Décision arbitrable étayée par des preuves matérielles directes.
-2. Vérification ciblée requise sur un point d'incertitude isolé.
-3. Constat motivé d'impossibilité de conclure sans données complémentaires.
+- **Les Lionnes — The Arc:** the transformation of a collective experience into a documented, accessible corpus. [Explore the Arc](https://leslionnes2019.com/arc)
+- **Galaxie:** inquiry into transformations within human environments. [Read the publications](https://tothegalaxie.substack.com/)
+- **Denekt:** the organisation and mobilisation of knowledge across situations.
+- **My website:** writing, inquiry and the design of ways to perceive situations. [Explore my work](https://denenodjimbondjim.com/)
 
----
+## Design principles
 
-## Échantillon de Méthode et Enquêtes
+My current practice includes:
 
-L'échantillon documentaire ci-dessous expose la démarche d'investigation socio-technique appliquée aux systèmes complexes et aux transitions logicielles. Cette documentation permet d'évaluer la rigueur d'analyse sans livrer de protocoles d'exploitation automatisables.
+- Explicit decision boundaries and conditions for intervention or withdrawal.
+- Traceable decisions, provenance and continuity across tools.
+- Testing assumptions against contradictory evidence and possible false positives.
+- Minimal, reversible changes that preserve existing capabilities.
+- Delegation with explicit authority, stopping conditions and documented outcomes.
 
-- Extrait libre du carnet de méthode via [Consultation du premier chapitre](https://denenodjimbondjim.com/boutique)
-- Soumission d'une question ou d'une situation anonymisée via le [Sas d'accueil direct](https://denenodjimbondjim.com/apporter-une-situation)
+AI is one of the instruments used to implement and test these principles. The Archipelago provides a working environment in which its usefulness and limits can be examined.
 
----
+## En français
 
-## Protocole d'Engagement et Écologie du Travail
+Je conçois des systèmes dont les composantes peuvent évoluer tout en conservant leur mémoire et leur autonomie. Mon travail porte sur les transformations des milieux humains, organisationnels et techniques, ainsi que sur les conditions de circulation des connaissances.
 
-Pour garantir l'efficacité de l'intervention et préserver la qualité des arbitrages, chaque mission applique les conditions suivantes :
-1. Sas d'entrée obligatoire avec transmission d'une situation professionnelle par écrit (faits observables sans données sensibles requises).
-2. Tout échange initial ou question s'effectue exclusivement par le formulaire d'accueil de situation, sans sollicitation directe par courriel.
-3. Collaboration asynchrone par défaut, rythmée par des notes d'analyse et des revues documentées.
-4. Échanges relatifs à une mission conduits directement avec la personne responsable de la décision arbitrée.
-5. Interventions forfaitaires délimitées dans le temps, excluant toute assistance en régie indéterminée.
+L’Archipel constitue un terrain d’expérimentation en cours. Les enquêtes, les publications et les dispositifs numériques permettent d’observer les effets de mes choix de conception et de les réviser lorsque les situations évoluent.
 
-Accès au formulaire d'accueil et dépôt d'une situation :
-- [Apporter une situation](https://denenodjimbondjim.com/apporter-une-situation)
+## Contact
+
+[Découvrir mon travail](https://denenodjimbondjim.com/) · [Apporter une situation](https://denenodjimbondjim.com/apporter-une-situation)
