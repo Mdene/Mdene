@@ -1,6 +1,6 @@
 # Dénénodji M’Bondjim
 
-**Independent Researcher & Systems Designer**
+**Independent Researcher, Curatorial Practitioner & Systems Designer**
 
 I investigate how situations change, how knowledge travels between environments and how the conditions created by a system affect the people who use it.
 
